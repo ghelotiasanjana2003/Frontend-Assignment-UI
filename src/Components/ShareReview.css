@@ -1,0 +1,107 @@
+/* WRAPPER */
+
+.share-review-wrapper {
+    width: 100%;
+    margin: 30px 0;
+}
+
+
+/* MAIN CARD */
+
+.share-review-card {
+    width: 100%;
+
+       background: #FAFAFA80;
+    backdrop-filter: blur(100px);
+
+    border-radius: 18px;
+
+    padding: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+
+/* LEFT SIDE */
+
+.share-left {
+    max-width: 55%;
+}
+
+.share-left h3 {
+    font-size: 22px;
+    font-weight: 700;
+
+    margin-bottom: 10px;
+}
+
+
+.share-left p {
+    font-size: 14px;
+    line-height: 1.6;
+font-weight: 500;
+    color: #4F4F4F;
+
+    margin-bottom: 10px;
+}
+
+
+/* LINK */
+
+.share-link {
+       display: inline-block;
+    font-size: 15px;
+    color: #7464E4;
+    margin-bottom: 14px;
+    cursor: pointer;
+    font-weight: 500;
+
+}
+
+
+/* BUTTON */
+
+.share-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    background: #7464E4;
+    color: white;
+
+    border: none;
+
+      padding: 14px 25px;
+    border-radius: 30px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.share-btn:hover {
+    background: #594de0;
+}
+
+
+/* RIGHT SIDE */
+
+.share-right {
+    width: 380px;
+    flex-shrink: 0;
+
+    display: flex;
+    justify-content: center;
+}
+
+.share-right img {
+    width: 100%;
+    object-fit: contain;
+}

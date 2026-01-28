@@ -1,0 +1,501 @@
+.slider-wrapper {
+    width: 100%;
+    padding: 24px 0;
+}
+
+.scroll-container {
+    display: flex;
+    gap: 24px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    scroll-behavior: smooth;
+    padding: 0;
+}
+
+.scroll-container3 {
+    display: flex;
+    gap: 24px;
+    scroll-behavior: smooth;
+    justify-content: start;
+    flex-wrap: wrap;
+    padding: 0;
+}
+
+.scroll-container::-webkit-scrollbar {
+    display: none;
+}
+
+.scroll-container {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+
+.slider-card {
+    min-width: 95%;
+    max-width: 95%;
+
+    height: 300px;
+
+    background: #fff;
+    border-radius: 18px;
+
+    display: flex;
+    flex-shrink: 0;
+
+    overflow: hidden;
+
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.ambience {
+    position: absolute;
+    top: 0px;
+    right: 0;
+    background: #008000;
+    color: white;
+    padding: 4px 15px;
+    border-radius: 0 10px;
+    font-size: 12px;
+}
+
+.occasion {
+    position: absolute;
+    bottom: 20px;
+    right: 0;
+    font-size: 18px;
+    font-weight: 600;
+    width: 100%;
+    text-align: center;
+    padding: 0 20px;
+    color: white;
+}
+
+.dinner {
+    position: absolute;
+    bottom: 20px;
+    right: 0;
+    font-size: 16px;
+    font-weight: 500;
+    width: 100%;
+    text-align: start;
+    padding: 0 20px;
+    color: white;
+}
+
+/* EARN BADGE */
+
+.earn-badge {
+    position: absolute;
+    top: 12px;
+    left: 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #DDDDDDB8;
+    color: black;
+    padding: 2px 12px;
+    border-radius: 0 16px 16px 0;
+    font-size: 12px;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+}
+
+.earn-badge svg {
+    font-size: 12px;
+}
+
+.slider-card2 {
+    min-width: 27%;
+    max-width: 27%;
+    height: 430px;
+    background: #fff;
+    border-radius: 18px;
+
+    display: flex;
+    flex-shrink: 0;
+
+    overflow: hidden;
+
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.slider-card3 {
+    min-width: 18%;
+    max-width: 18%;
+    height: 300px;
+    background: #fff;
+    border-radius: 18px;
+    display: flex;
+    flex-shrink: 0;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.slider-card4 {
+    min-width: 32%;
+    max-width: 32%;
+    height: 450px;
+    background: #fff;
+    border-radius: 18px;
+    display: flex;
+    flex-shrink: 0;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.slider-card5 {
+    min-width: 32%;
+    max-width: 32%;
+    height: 320px;
+    background: #fff;
+    border-radius: 18px;
+    display: flex;
+    flex-shrink: 0;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.view-more {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    justify-self: center;
+    background: #7464E4;
+    color: white;
+    margin-top: 30px;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* LEFT */
+
+.card-left {
+    width: 38%;
+    position: relative;
+}
+
+.card-left2 {
+    width: 100%;
+    position: relative;
+}
+
+.card-left3 {
+    width: 100%;
+    position: relative;
+}
+
+.card-left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-left2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-left3 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0) 30.36%, #000000 100%);
+
+}
+
+.card-cta {
+    margin-top: 10px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(80.58deg, #7464E4 -0.88%, #1A00D2 100%);
+    padding: 10px 14px;
+    border-radius: 6px;
+}
+
+.cta-line {
+    width: 6px;
+    height: 50px;
+    position: absolute;
+    right: 15%;
+    background-color: white;
+    transform: rotate(-28deg);
+}
+
+.cta-text {
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.cta-text b {
+    color: #ffe44d;
+}
+
+
+.cta-btn {
+    background: transparent;
+    color: white;
+    border: none;
+    padding: 0;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+
+.card-icons {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.title-row img {
+    width: 20px;
+    height: 20px;
+}
+
+.card-icons-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30px;
+    height: 30px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 50%;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.inclusion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 6px;
+}
+
+.filter-btn-div {
+    position: relative;
+}
+
+.filter-btn {
+    width: 35px;
+    height: 35px;
+    background: #D8D5F0;
+    color: #7464E4;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.filter-btn2 {
+    width: 25px;
+    height: 25px;
+    background: #DFDCF7;
+    color: #5b4df5;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    cursor: pointer;
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    border: 1px solid #FFFFFF;
+}
+
+.card-icons-div.liked {
+    background: #ffecec;
+    color: #e74c3c;
+}
+
+/* RIGHT */
+
+.card-right {
+    width: 62%;
+
+    padding: 18px 22px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+/* TOP */
+
+.user-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-size: 12px;
+    color: #666;
+}
+
+.user-row img {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+}
+
+.title-row {
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    gap: 6px;
+    flex-direction: column;
+    margin: 6px 0;
+}
+
+.title-row h4 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.verify {
+    color: #5b4df5;
+}
+
+.rating {
+    font-size: 13px;
+    color: #444;
+}
+
+.location-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    font-size: 13px;
+    color: #666;
+}
+
+/* .distance {
+    background: #eee;
+    padding: 2px 8px;
+    border-radius: 10px;
+} */
+
+.pill-row {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.pill {
+    background: #f3f3f3;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    color: #4F4F4F;
+    font-weight: 600;
+}
+
+
+/* MIDDLE */
+.inclusion {
+    text-align: end;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+
+.inclusion h5 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.inclusion-row {
+    font-size: 11px;
+    padding: 4px 10px;
+    border-radius: 14px;
+    margin-bottom: 6px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.inclusion-row.green {
+    background: #e9f9ef;
+    color: #2ca44f;
+}
+
+.inclusion-row.red {
+    background: #ffecec;
+    color: #e34d4d;
+}
+
+.inclusion-row.gray {
+    background: #f2f2f2;
+    color: #555;
+}
+
+.inclusion .more {
+    color: #5b4df5;
+    margin-left: 6px;
+    font-weight: 500;
+    text-decoration: underline;
+    font-size: 14px;
+
+}
+
+.card-middle {
+    width: 30%;
+}
+
+.card-top {
+    width: 70%;
+}
+
+/* BOTTOM */
+
+.card-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #eee;
+    padding-top: 12px;
+}
+
+
+.card-price {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.card-bottom button {
+    background: #5b4df5;
+    color: white;
+
+    border: none;
+
+    padding: 8px 20px;
+    border-radius: 22px;
+
+    font-size: 14px;
+    cursor: pointer;
+}
