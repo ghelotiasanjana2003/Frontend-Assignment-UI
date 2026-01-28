@@ -2,12 +2,10 @@ import "./CardSlider.css";
 import {
     FaMapMarkerAlt,
     FaHeart,
-    FaShareAlt,
+    FaShareAlt, FaUtensils, FaHourglassHalf
 } from "react-icons/fa";
 import { MdTune, MdFilterList } from "react-icons/md";
 import { useState } from "react";
-import { FaUtensils } from "react-icons/fa";
-import { FaHourglassHalf } from "react-icons/fa";
 
 function CardSlider({ data }) {
 
@@ -22,7 +20,7 @@ function CardSlider({ data }) {
 
                         <div className="card-left">
 
-                            <img src={item.image}   alt="img" />
+                            <img src={item.image} alt="img" />
 
                             <div className="card-icons">
 
@@ -69,8 +67,8 @@ function CardSlider({ data }) {
                                             src="https://i.imgur.com/1X6R0Qk.png"
                                             alt="img"
                                         />
-                                        <span style={{color:'#070707'}}>
-                                            <bold style={{fontWeight:'600'}}> {item.user}</bold> attended here last
+                                        <span style={{ color: '#070707' }}>
+                                            <bold style={{ fontWeight: '600' }}> {item.user}</bold> attended here last
                                         </span>
                                     </div>
 
@@ -78,7 +76,7 @@ function CardSlider({ data }) {
 
                                         <div className="d-flex gap-2 align-items-end">
 
-                                            <img src="/assets/f-bar.png"   alt="img" />
+                                            <img src="/assets/f-bar.png" alt="img" />
                                             <h4 className="mb-0">{item.title}</h4>
                                             <span>⭐ {item.rating} ({item.reviews})</span>
                                             <span style={{ textDecoration: "underline" }}>
@@ -111,12 +109,12 @@ function CardSlider({ data }) {
                                         </span>
 
                                         <span className="pill">
-                                            <FaUtensils size={10} style={{marginRight:'3px', marginBottom:'3px'}}/>
+                                            <FaUtensils size={10} style={{ marginRight: '3px', marginBottom: '3px' }} />
                                             3 hrs
                                         </span>
 
                                         <span className="pill">
-                                            <FaHourglassHalf size={10} style={{marginRight:'3px', marginBottom:'3px'}}/>
+                                            <FaHourglassHalf size={10} style={{ marginRight: '3px', marginBottom: '3px' }} />
                                             1.5 hrs
                                         </span>
 
