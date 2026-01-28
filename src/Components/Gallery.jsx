@@ -44,19 +44,19 @@ function Gallery() {
                         <img
                             src={item.images[0]}
                             className="stack-img deep"
-                            alt=""
+                              alt="img"
                         />
 
                         <img
                             src={item.images[1]}
                             className="stack-img back"
-                            alt=""
+                              alt="img"
                         />
 
                         <img
                             src={item.images[2]}
                             className="stack-img mid"
-                            alt=""
+                              alt="img"
                         />
 
                         <div className="stack-front">
@@ -64,7 +64,7 @@ function Gallery() {
                             <img
                                 src={item.images[2]}
                                 className="stack-img front"
-                                alt=""
+                                alt="img"
                             />
 
                             <div className="stack-overlay">

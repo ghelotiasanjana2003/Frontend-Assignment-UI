@@ -1,17 +1,15 @@
 import "./CardSlider.css";
 import {
     FaMapMarkerAlt,
-    FaStar,
     FaHeart,
     FaShareAlt,
-    FaCheckCircle,
 } from "react-icons/fa";
 import { MdTune, MdFilterList } from "react-icons/md";
 import { useState } from "react";
 import { FaUtensils } from "react-icons/fa";
 import { FaHourglassHalf } from "react-icons/fa";
 
-function CardSlider({ data, type }) {
+function CardSlider({ data }) {
 
     const [liked, setLiked] = useState({});
 
@@ -24,7 +22,7 @@ function CardSlider({ data, type }) {
 
                         <div className="card-left">
 
-                            <img src={item.image} alt="" />
+                            <img src={item.image}   alt="img" />
 
                             <div className="card-icons">
 
@@ -69,7 +67,7 @@ function CardSlider({ data, type }) {
                                     <div className="user-row">
                                         <img
                                             src="https://i.imgur.com/1X6R0Qk.png"
-                                            alt=""
+                                            alt="img"
                                         />
                                         <span style={{color:'#070707'}}>
                                             <bold style={{fontWeight:'600'}}> {item.user}</bold> attended here last
@@ -80,7 +78,7 @@ function CardSlider({ data, type }) {
 
                                         <div className="d-flex gap-2 align-items-end">
 
-                                            <img src="/assets/f-bar.png" alt="" />
+                                            <img src="/assets/f-bar.png"   alt="img" />
                                             <h4 className="mb-0">{item.title}</h4>
                                             <span>⭐ {item.rating} ({item.reviews})</span>
                                             <span style={{ textDecoration: "underline" }}>

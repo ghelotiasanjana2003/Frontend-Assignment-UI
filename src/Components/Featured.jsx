@@ -1,5 +1,5 @@
 import "./CardSlider.css";
-import { FaArrowRight, FaArrowUp } from "react-icons/fa";
+import { FaArrowRight } from "react-icons/fa";
 function Featured({ data }) {
 
     return (
@@ -11,7 +11,7 @@ function Featured({ data }) {
 
                         <div className="card-left3">
 
-                            <img src={item.img} alt="" />
+                            <img src={item.img}   alt="img"/>
                             <div className="dinner">
                                 Best Dinner Spots
                                 <br  className="mt-2"></br>

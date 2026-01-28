@@ -8,7 +8,6 @@ import {
     FaBell,
     FaBookmark,
     FaStar,
-    FaWallet,
 } from "react-icons/fa";
 
 import { NavLink } from "react-router-dom";
@@ -51,7 +50,7 @@ function SideBar() {
                                         process.env.PUBLIC_URL +
                                         "/assets/box.png"
                                     }
-                                    alt=""
+                                      alt="img"
                                 />
                             </div>
                         )}

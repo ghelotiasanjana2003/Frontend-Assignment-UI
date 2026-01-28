@@ -17,7 +17,7 @@ function Posts({ data }) {
           <div key={i} className="slider-card4">
 
             <div className="card-left3">
-              <img src={item.img} alt="" />
+              <img src={item.img} alt="img" />
             </div>
 
           </div>

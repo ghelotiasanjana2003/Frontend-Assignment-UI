@@ -1,11 +1,8 @@
 import "./CardSlider.css";
-import { useState } from "react";
 import { FaGift } from "react-icons/fa";
 
 
-function CardSliderImages({ data, type }) {
-
-    const [liked, setLiked] = useState({});
+function CardSliderImages({ data }) {
 
     return (
         <div className="slider-wrapper">
@@ -16,8 +13,8 @@ function CardSliderImages({ data, type }) {
 
                         <div className="card-left2">
 
-                            <img src={item.img} alt="" />
-   {/* Earn Badge */}
+                            <img src={item.img} alt="img" />
+                            {/* Earn Badge */}
                             <div className="earn-badge">
                                 <FaGift />
                                 <span>Earn 25 Tulips</span>

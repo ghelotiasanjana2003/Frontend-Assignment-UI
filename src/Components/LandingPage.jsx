@@ -460,7 +460,7 @@ function LandingPage() {
                                                         <div className="info">
 
                                                             <h5>
-                                                                <img src="/assets/green.svg"
+                                                                <img src="/assets/green.svg"   alt="img"
                                                                     style={{
                                                                         width: '20px',
                                                                         height: '20px',
@@ -676,14 +676,14 @@ function LandingPage() {
                     <div className="d-flex gap-2" style={{ backgroundColor: 'white', borderRadius: '45px', padding: '10px' }}>
                         <div className="cta-item">
                             <span className="cta-icon">
-                                <img src="/assets/percent.png" />
+                                <img src="/assets/percent.png"   alt="img"/>
                             </span>
                             <div>
                                 <p>Pay Now</p>
                                 <small>Flat 25% off</small>
                             </div>
                             <div className="d-flex gap-2" style={{ backgroundColor: 'white', borderRadius: '35px', padding: '10px' }}>
-                                <img src="/assets/tulip.png" />
+                                <img src="/assets/tulip.png"   alt="img"/>
                                 <small style={{ color: '#7464E4', fontSize: '12px' }}>Usable Tulips 400</small>
                             </div>
                         </div>
@@ -695,7 +695,7 @@ function LandingPage() {
                             }}
                         >
                             <span className="cta-icon">
-                                <img src="/assets/book.png" />
+                                <img src="/assets/book.png"   alt="img"/>
                             </span>
                             <div>
                                 <p>Pre-Booking</p>

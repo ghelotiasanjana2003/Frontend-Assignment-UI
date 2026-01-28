@@ -1,6 +1,6 @@
 import "./CardSlider.css";
 
-function Occasion({ data, type }) {
+function Occasion({ data }) {
 
     return (
         <div className="slider-wrapper">
@@ -11,7 +11,7 @@ function Occasion({ data, type }) {
 
                         <div className="card-left3">
 
-                            <img src={item.img} alt="" />
+                            <img src={item.img}   alt="img" />
                             <div className="occasion">
                                 {item.text}
                             </div>
